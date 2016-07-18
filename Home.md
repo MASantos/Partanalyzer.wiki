@@ -3,39 +3,39 @@ Welcome to the Partanalyzer wiki!
 The MAN file contains the full output of --help option. It explains all of them and provides a few examples.
 
 
-Full help (as of version alpha 1.0.)
+Full help (as of version alpha 1.0.)   
 			partanalyzer (Partition Analyzer)
 
-Usage:
-       partanalyzer [-h|--help] (Use --help for more details)
-       partanalyzer --version
-       partanalyzer [OPTIONS] COMMAND ARGS
+Usage:   
+       partanalyzer [-h|--help] (Use --help for more details)   
+       partanalyzer --version   
+       partanalyzer [OPTIONS] COMMAND ARGS  
 
-        OPTIONS
-                --debug
-                --verbose
-                -q , --quiet
-                -z, --pid-normalization [s|p|r|l]
-                -t , --format partition_format
-                --tab tab_file
-                --DIST_SUBSPROJECT
-                --beta beta_value
-                --mu mu_value
+        OPTIONS   
+                --debug   
+                --verbose   
+                -q , --quiet                          
+                -z, --pid-normalization [s|p|r|l]   
+                -t , --format partition_format   
+                --tab tab_file      
+                --DIST_SUBSPROJECT   
+                --beta beta_value   
+                --mu mu_value   
 
-        COMMANDS
+        COMMANDS   
 
-   Defining the algebra of partitions
-       (-i|-u) partition1  partition2  [partition1_offset (=2) ] [partition2_offset (=partition1_offset) ]
-       (-I|-U) [-ofs partition_offset (=2)] [-f partition_list | partition1 [ partition2 [ ... ]]]
+   Defining the algebra of partitions   
+       (-i|-u) partition1  partition2  [partition1_offset (=2) ] [partition2_offset (=partition1_offset) ]   
+       (-I|-U) [-ofs partition_offset (=2)] [-f partition_list | partition1 [ partition2 [ ... ]]]   
 
-   For analyzing partitions
-       (-v|-e|-p) partition1  partition2  [partition1_offset (=2) ] [partition2_offset (=partition1_offset) ]
-       -c matrix-of-values partition1 [threshold (=-1.0)] [partition_offset (=2)]
-       -d matrix-of-values partition1 [partition_offset (=2)]
-       (-Q|-R|-T) [-ext extensivity] [-ofs partition_offset (=2)] [-f partition_list | partition1 [ partition2 [ ... ]]]
-       (-V|-E|-P) [-ofs partition_offset (=2)] [-f partition_list | partition1 [ partition2 [ ... ]]]
-       --pstat-sym [-ofs partition_offset (=2)] [-f partition_list | partition1 [ partition2 [ ... ]]]
-       (--ipot|--cpot|--jpot|--v-measure-h) entropy [-ext extensivity] [-ofs partition_offset (=2)] [-f partition_list | partition1 [ partition2 [ ... ]]]
+   For analyzing partitions   
+       (-v|-e|-p) partition1  partition2  [partition1_offset (=2) ] [partition2_offset (=partition1_offset) ]   
+       -c matrix-of-values partition1 [threshold (=-1.0)] [partition_offset (=2)]   
+       -d matrix-of-values partition1 [partition_offset (=2)]   
+       (-Q|-R|-T) [-ext extensivity] [-ofs partition_offset (=2)] [-f partition_list | partition1 [ partition2 [ ... ]]]  
+       (-V|-E|-P) [-ofs partition_offset (=2)] [-f partition_list | partition1 [ partition2 [ ... ]]]   
+       --pstat-sym [-ofs partition_offset (=2)] [-f partition_list | partition1 [ partition2 [ ... ]]]   
+       (--ipot|--cpot|--jpot|--v-measure-h) entropy [-ext extensivity] [-ofs partition_offset (=2)] [-f partition_list | partition1 [ partition2 [ ... ]]]   
        (--mpot|--cmpot|--SSSA) entropy [-ext extensivity] [-ofs partition_offset (=2)] [-f partition_list | partition1 [ partition2 [ ... ]]]
        (-C|-H) [-cons] [-ofs partition_offset (=2)] [-f partition_list | [partition1 [ partition2 [ ... ]]]
        (-A|-S|--Info) [-ofs partition_offset (=2)] [-f partition_list | [partition1 [ partition2 [ ... ]]]
