@@ -7,9 +7,9 @@ Full help (as of version alpha 1.0.)
 			partanalyzer (Partition Analyzer)
 
 Usage:   
-       partanalyzer [-h|--help] (Use --help for more details)   
-       partanalyzer --version   
-       partanalyzer [OPTIONS] COMMAND ARGS  
+        partanalyzer [-h|--help] (Use --help for more details)   
+        partanalyzer --version   
+        partanalyzer [OPTIONS] COMMAND ARGS  
 
         OPTIONS   
                 --debug   
